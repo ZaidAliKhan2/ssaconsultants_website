@@ -18,7 +18,7 @@ export function initWhyComparison() {
       view.classList.toggle('is-active', active);
     });
     if (announce) status.textContent = value === 'connected'
-      ? 'SSA connected approach: shared context, clearer coordination and aligned execution.'
+      ? 'The TimsyPay approach: shared context, clearer coordination and aligned execution.'
       : 'Fragmented approach: separate providers, repeated context and more handoffs to coordinate.';
     // Keep optional reveal trigger positions accurate if the selected copy changes height.
     window.ScrollTrigger?.refresh();

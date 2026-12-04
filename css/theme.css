@@ -1,0 +1,131 @@
+/* Shared surfaces and controls */
+h1 em, h2 em { color: inherit; font-style: inherit; }
+:focus-visible { outline-color: var(--brand-dark); }
+:is(.section-dark, .hero, .services-hero, .site-footer) :focus-visible { outline-color: var(--white); }
+
+.site-header, .site-header.scrolled {
+  color: var(--ink);
+  background: var(--paper);
+  border-bottom: 1px solid var(--border);
+}
+.brand-logo, .site-header.scrolled .brand-logo { width: 184px; height: auto; mix-blend-mode: multiply; }
+.footer-brand .brand-logo { width: 216px; height: auto; mix-blend-mode: lighten; }
+.nav-links a, .nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--ink); font-weight: 600; }
+.nav-links a[aria-current="page"], .nav-links a:hover { text-decoration: underline; text-underline-offset: 6px; }
+.nav-links a::after { content: none; }
+.menu-toggle { border-color: var(--border); color: var(--ink); }
+.button {
+  min-height: 48px;
+  padding: 10px 20px;
+  border-radius: var(--radius);
+  font-size: .92rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.button:hover { transform: none; }
+.button-primary { background: var(--brand); color: var(--white); }
+.button-primary:hover { background: var(--brand-dark); color: var(--white); }
+.button-ghost-light, .button-ghost-light:hover {
+  border: 2px solid var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+}
+.button-ghost-light:hover { background: var(--sand); }
+.text-link, .service-link h3, .about-capability-links a {
+  color: var(--brand-dark);
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+.text-link { display: inline; padding: 0; border: 0; }
+.site-footer, .footer-column h3 { color: var(--white); }
+.footer-column a:hover, .footer-legal a:hover, .footer-agency {
+  color: var(--white);
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+.footer-agency:hover, .footer-agency:focus-visible { color: var(--white); }
+
+.positioning, .approach, .about-thinking, .about-who, .contact-inquiry,
+.why-fragmentation, .why-outcomes, .pos-detail { background: var(--paper); }
+.services, .why, .process, .about-connections, .about-capabilities, .contact-next,
+.why-reasons, .web-detail, .marketing-detail, .services-faq { background: var(--sand); }
+.final-cta { background: var(--brand); color: var(--white); }
+.final-cta .button-primary { border-color: var(--white); }
+.final-cta h2 { font-weight: 800; }
+.final-cta-inner > p { color: var(--white); }
+.final-cta .button-row { justify-content: center; }
+
+/* Photographic bands use flat masks and solid text panels. */
+.hero-atmosphere {
+  background: var(--ink) url("../assets/images/hero-poster.webp") center / cover no-repeat;
+}
+.hero-video-overlay { background: var(--video-overlay); }
+.hero-atmosphere { filter: brightness(.96); }
+.hero-layout { text-align: left; }
+.hero-content { max-width: 1040px; margin-inline: 0; }
+.hero-title { margin-inline: 0; font-weight: 800; }
+.hero-title em { color: inherit; }
+.hero-copy { margin-inline: 0; color: var(--white); }
+.hero .button-row { justify-content: flex-start; margin-inline: 0; }
+.services-hero h1, .about-hero h1, .why-page-hero h1, .contact-hero h1, .legal-hero h1 { font-weight: 800; }
+.about-hero-copy { width: 46%; }
+.about-hero-photo { width: 50%; }
+.services-hero em, .about-hero em, .why-page-hero em, .contact-hero em { color: inherit; }
+.why-image figcaption, .detail-photo figcaption {
+  inset: auto 0 0;
+  margin: 0;
+  padding: 12px 18px;
+  color: var(--white);
+  background: var(--ink);
+}
+
+/* Service cards, comparison panels, and form controls. */
+.service-link, .journey-step, .contact-next-steps article,
+.inquiry-form, .why-business-map, .why-comparison-map {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--white);
+}
+.service-link { overflow: hidden; }
+.service-content { padding: 23px 24px 26px; border-top: 1px solid var(--border); }
+.service-link:hover h3 { translate: none; }
+.service-link:hover .service-content { border-color: var(--border); }
+.journey-step, .contact-next-steps article { padding: 20px; }
+.journey-verb, .service-statement { font-weight: 800; letter-spacing: -.02em; }
+.journey-step h3 { font: 700 1rem/1.4 var(--font-display); }
+.why { color: var(--ink); }
+.why .eyebrow { color: var(--brand-dark); }
+.why .reasons, .why .reason { border-color: var(--border); }
+.why .why-trigger, .why .reason p, .why .reason.is-active p { color: var(--ink); }
+.why .reason.is-active .why-trigger { color: var(--brand-dark); }
+.why .why-trigger:focus-visible { outline-color: var(--brand-dark); }
+.detail-photo, .why-image, .about-who-photo, .about-capabilities-photo, .about-principle-photo {
+  border-radius: var(--radius);
+}
+.why-comparison-map { background: var(--ink); border-color: var(--dark-border); }
+.why-comparison-controls button { border-radius: var(--radius) var(--radius) 0 0; }
+.why-comparison-controls button[aria-pressed="true"] { background: var(--brand-dark); border-color: var(--sand); }
+.why-comparison-controls button:hover { color: var(--white); background: var(--brand-dark); }
+.why-comparison-map .why-connected-paths, .why-comparison-map .why-fragment-paths { stroke: var(--sand); }
+.inquiry-form { padding: clamp(18px, 4vw, 42px); }
+.inquiry-service span, .inquiry-confirmation { border-radius: var(--radius); }
+.inquiry-error { font-weight: 600; }
+.inquiry-field [aria-invalid="true"] { border: 2px solid var(--ink); }
+.contact-details a { color: var(--brand-dark); text-decoration: underline; text-underline-offset: .22em; }
+
+@media (min-width: 901px) {
+  .hero-title { font-size: clamp(3.25rem, 5.5vw, 5rem); }
+}
+@media (max-width: 900px) {
+  body.menu-open .site-header, body.menu-open .site-header.scrolled, .mobile-panel { background: var(--paper); }
+  .mobile-panel a { color: var(--ink); border-color: var(--border); }
+  .mobile-panel .button { color: var(--white); }
+  .about-hero-copy, .about-hero-photo { width: 100%; }
+  .hero .button-row { margin-inline: 0; }
+}
+@media (max-width: 620px) {
+  .brand-logo, .site-header.scrolled .brand-logo { width: 164px; }
+  .hero-atmosphere { background-position: 60% center; }
+  .hero-title { font-size: clamp(2.45rem, 10vw, 3.25rem); }
+  .journey-step { padding: 18px; }
+}

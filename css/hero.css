@@ -2,13 +2,13 @@
 .hero { position: relative; isolation: isolate; display: flex; align-items: center; min-height: max(700px, 92svh); padding: 145px 0 125px; overflow: hidden; color: var(--white); background: var(--ink); }
 .hero-atmosphere { position: absolute; z-index: -1; inset: 0; overflow: hidden; pointer-events: none; }
 .hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; pointer-events: none; }
-.hero-video-overlay { position: absolute; inset: 0; background: linear-gradient(90deg,rgba(11,16,32,.92) 0%,rgba(11,16,32,.78) 42%,rgba(11,16,32,.60) 66%,rgba(11,16,32,.35) 100%),linear-gradient(0deg,var(--ink) 0%,transparent 25%,transparent 75%,rgba(11,16,32,.35) 100%); }
+.hero-video-overlay { position: absolute; inset: 0; background: var(--video-overlay); }
 .hero-layout { position: relative; width: min(calc(100% - 64px),1200px); text-align: center; }
 .hero-content { max-width: 1160px; margin-inline: auto; }
-.hero-title { margin: 0 auto 30px; font-size: clamp(3.25rem,6.1vw,5.65rem); font-weight: 600; letter-spacing: -.055em; line-height: 1.07; }
-.hero-title em { color: #8ea0ff; font-style: normal; }
+.hero-title { margin: 0 auto 30px; font-size: clamp(3.25rem,6.1vw,5.65rem); font-weight: 600; letter-spacing: -.02em; line-height: 1.07; }
+.hero-title em { color: var(--white); font-style: normal; }
 .title-line { display: block; overflow: hidden; padding-bottom: .08em; }.title-line > span { display: block; }
-.hero-copy { max-width: 670px; margin: 0 auto 36px; color: #b0b8ca; font-size: clamp(1rem,1.25vw,1.1rem); line-height: 1.8; }
+.hero-copy { max-width: 670px; margin: 0 auto 36px; color: var(--white); font-size: clamp(1rem,1.25vw,1.1rem); line-height: 1.8; }
 .hero .button-row { justify-content: center; }
 @media (max-width: 900px) {
   .hero { min-height: max(660px,90svh); padding: 135px 0 110px; }
@@ -16,7 +16,7 @@
   .hero-title { font-size: clamp(3.1rem,7.8vw,4.3rem); }
   .hero-copy { max-width: 600px; }
   .hero-video { object-position: 60% center; }
-  .hero-video-overlay { background: linear-gradient(90deg,rgba(11,16,32,.90),rgba(11,16,32,.72) 65%,rgba(11,16,32,.55)),linear-gradient(0deg,var(--ink),transparent 30%,transparent 75%,rgba(11,16,32,.35)); }
+  .hero-video-overlay { background: var(--video-overlay); }
 }
 @media (max-width: 620px) {
   .hero { min-height: 90svh; padding: 135px 0 110px; }

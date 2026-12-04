@@ -30,14 +30,11 @@ function initServiceNavigation() {
   const track = navigation.querySelector('.service-navigation-track');
   const links = [...track.querySelectorAll('a')];
   const sections = [...document.querySelectorAll('[data-service-section]')];
-  const cases = [...document.querySelectorAll('[data-use-case]')];
   let geometry = [];
-  let caseGeometry = [];
   let offset = 0;
   let dirty = true;
   let frame = 0;
   let currentLink = null;
-  let currentCase = cases[0];
 
   function measure() {
     const scrollY = window.scrollY;
@@ -46,7 +43,6 @@ function initServiceNavigation() {
       const rect = section.getBoundingClientRect();
       return { section, top: rect.top + scrollY, bottom: rect.bottom + scrollY };
     });
-    caseGeometry = cases.map(element => ({ element, top: element.getBoundingClientRect().top + scrollY }));
     dirty = false;
   }
 
@@ -71,18 +67,11 @@ function initServiceNavigation() {
         }
       }
     }
-    const caseLine = window.scrollY + Math.max(offset + 100, window.innerHeight * .5);
-    const focusedCase = caseGeometry.filter(item => item.top <= caseLine).at(-1)?.element || cases[0];
-    if (focusedCase !== currentCase) {
-      currentCase?.classList.remove('is-active');
-      focusedCase.classList.add('is-active');
-      currentCase = focusedCase;
-    }
   }
   function schedule() { if (!frame) frame = requestAnimationFrame(render); }
   function invalidate() { dirty = true; schedule(); }
   const observer = new ResizeObserver(invalidate);
-  document.querySelectorAll('main > section, .automation-use-case, .service-navigation').forEach(section => observer.observe(section));
+  document.querySelectorAll('main > section, .service-navigation').forEach(section => observer.observe(section));
   window.addEventListener('scroll', schedule, { passive: true });
   window.addEventListener('resize', invalidate, { passive: true });
   window.addEventListener('hashchange', schedule);
@@ -117,7 +106,6 @@ function initServiceReveals() {
 function boot() {
   initNavigation();
   initServiceFaq();
-  if (window.lucide) window.lucide.createIcons({ attrs: { 'stroke-width': 1.6 } });
   initServiceNavigation();
   initServiceReveals();
 }

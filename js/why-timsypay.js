@@ -1,6 +1,6 @@
 /** Hover, focus and tap share a single image-selection state. */
-export function initWhySSA() {
-  const section = document.querySelector('[data-why-ssa]');
+export function initWhyTimsyPay() {
+  const section = document.querySelector('[data-why-timsypay]');
   if (!section) return;
   const buttons = [...section.querySelectorAll('[data-why-state]')];
   const photos = [...section.querySelectorAll('[data-why-photo]')];

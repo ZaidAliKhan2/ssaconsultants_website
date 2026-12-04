@@ -31,8 +31,8 @@
   body.menu-open .site-header,
   body.menu-open .site-header.scrolled {
     border-color: transparent;
-    background: #0B1020;
-    backdrop-filter: none;
+    background: var(--ink);
+
   }
   .mobile-panel {
     position: fixed;
@@ -51,7 +51,7 @@
     overflow-x: hidden;
     overflow-y: auto;
     overscroll-behavior: contain;
-    background: #0B1020;
+    background: var(--ink);
     -webkit-overflow-scrolling: touch;
   }
   .mobile-panel.is-open {
@@ -61,7 +61,7 @@
     flex: none;
     padding: 14px 0;
     border-bottom: 1px solid var(--dark-border);
-    color: rgba(255, 255, 255, 0.85);
+    color: var(--white);
     font-family: var(--font-display);
     font-size: 1.8rem;
   }
@@ -153,10 +153,6 @@
   .final-cta h2 {
     font-size: 2.75rem;
   }
-  .cta-rings {
-    width: 520px;
-    height: 520px;
-  }
   .footer-columns {
     grid-template-columns: 1fr 1fr;
     gap: 35px 25px;
@@ -180,15 +176,14 @@
   .journey { gap: 20px; }
 }
 @media (max-width: 900px) {
-  .services-grid { gap: 42px 24px; }.service-pos, .service-marketing { padding-top: 50px; }
+  .services-grid { gap: 20px; }
   .journey { grid-template-columns: repeat(3,1fr); row-gap: 35px; margin-top: 55px; }
 }
 @media (max-width: 620px) {
   .services-grid { display: block; }.service-feature { padding: 0; margin-bottom: 45px; }.service-feature:last-child { margin-bottom: 0; }.service-feature .service-image { aspect-ratio: 1.2; }.service-content h3 { font-size: 1.65rem; }.service-content p { font-size: .88rem; }
-  .journey { grid-template-columns: 1fr; gap: 28px; }.journey-step { padding: 24px 34px 0 0; }.journey-step h3 { min-height: 0; }.journey-verb { font-size: 2rem; }.journey-next { position: absolute; top: 25px; right: 0; margin: 0; }.journey-description { max-width: 290px; }
+  .journey { grid-template-columns: 1fr; gap: 28px; }.journey-step { padding: 24px 34px 0 0; }.journey-step h3 { min-height: 0; }.journey-verb { font-size: 2rem; }.journey-description { max-width: 290px; }
   .approach-note { display: block; }.approach-note p { margin-top: 8px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .service-link:hover img, .service-link:focus-visible img { transform: none; }
-  .service-link:hover h3, .service-link:hover .service-arrow { translate: none; }
 }
