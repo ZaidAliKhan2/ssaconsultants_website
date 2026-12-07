@@ -38,12 +38,11 @@ h1 em, h2 em { color: inherit; font-style: inherit; }
 }
 .text-link { display: inline; padding: 0; border: 0; }
 .site-footer, .footer-column h3 { color: var(--white); }
-.footer-column a:hover, .footer-legal a:hover, .footer-agency {
+.footer-column a:hover, .footer-legal a:hover {
   color: var(--white);
   text-decoration: underline;
   text-underline-offset: .22em;
 }
-.footer-agency:hover, .footer-agency:focus-visible { color: var(--white); }
 
 .positioning, .approach, .about-thinking, .about-who, .contact-inquiry,
 .why-fragmentation, .why-outcomes, .pos-detail { background: var(--paper); }
