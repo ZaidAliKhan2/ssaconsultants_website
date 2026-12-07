@@ -58,7 +58,7 @@ export class SiteFooter extends HTMLElement {
             </div>
           </div>
         </div>
-        <div class="container footer-bottom"><div class="footer-copyright"><span>© 2026 <!-- TODO: confirm legal entity -->TimsyPay</span><span class="footer-credit"><span class="footer-credit-separator" aria-hidden="true">·</span>Powered by <a class="footer-agency" href="https://www.auroveon.com" target="_blank" rel="noopener noreferrer">Auroveon</a></span></div><div class="footer-legal"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></div>
+        <div class="container footer-bottom"><div class="footer-copyright"><span>© 2026 <!-- TODO: confirm legal entity -->TimsyPay</span></div><div class="footer-legal"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></div>
       </footer>`;
   }
 }

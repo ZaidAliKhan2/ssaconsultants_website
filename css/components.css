@@ -42,7 +42,3 @@
 
 #footer-contact .footer-contact-item a, #footer-contact .footer-contact-item span { min-width: 0; margin-bottom: 0; }
 .footer-copyright { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; min-width: 0; }
-.footer-credit { white-space: nowrap; }
-.footer-credit-separator { margin-right: 12px; }
-.footer-agency { color: var(--brand); text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 3px; transition: color .2s, text-decoration-color .2s; }
-.footer-agency:hover, .footer-agency:focus-visible { color: var(--brand); text-decoration-color: currentColor; }
